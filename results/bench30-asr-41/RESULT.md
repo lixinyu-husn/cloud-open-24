@@ -1,27 +1,19 @@
 # Cloud Result: bench30-asr-41
 
-- status: **failed**
-- finished: 2026-12-28T13:58:32+00:00
-- duration: 8.02s
-- files: 1
+- status: **ok**
+- finished: 2026-12-28T14:04:51+00:00
+- duration: 13.8s
+- files: 2
 
 ## Files
-- `job.py` (149147 bytes)
+- `ASR_SHARD.json` (711 bytes)
+- `job.py` (149145 bytes)
 
 ## Log tail
 
 ```
 
 [stderr]
-Traceback (most recent call last):
-  File "/home/runner/work/cloud-open-24/cloud-open-24/results/bench30-asr-41/job.py", line 19, in <module>
-    model = fw.WhisperModel(MODEL, device="cpu", compute_type="int8")
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/faster_whisper/transcribe.py", line 681, in __init__
-    model_path = download_model(
-                 ^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/faster_whisper/utils.py", line 86, in download_model
-    raise ValueError(
-ValueError: Invalid model size ''tiny'', expected one of: tiny.en, tiny, base.en, base, small.en, small, medium.en, medium, large-v1, large-v2, large-v3, large, distil-large-v2, distil-medium.en, distil-small.en, distil-large-v3, distil-large-v3.5, large-v3-turbo, turbo
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 
 ```
