@@ -1,0 +1,21 @@
+{
+  "key_id": "K42",
+  "generation": 1,
+  "salt": "a304f5a145a796794512d36a6cceedd2",
+  "owner_name": "mm",
+  "owner_uid": "2baa72b3-e314-4810-934d-13d8248bfd2d",
+  "base_fp": "c7a0eaf87543",
+  "server_repo": "lixinyu-husn/cloud-open-24",
+  "envelope": "keys/K42-gen1.enc",
+  "cron": "41 */2 * * *",
+  "concurrency_group": "eternal-K42",
+  "triad_group": "T14",
+  "triad_role": "C",
+  "peers": [
+    "K40",
+    "K41",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "active"
+}
